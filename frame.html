@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모먼트 액자 개인정보처리방침</title>
+<style>
+body{margin:0;background:#f3f6f8;color:#162e3b;font:16px/1.65 system-ui,sans-serif}
+main{max-width:48rem;margin:auto;padding:2rem 1.25rem 3rem}
+h1,h2{line-height:1.25}h2{margin-top:1.8rem}a{color:#005a84}
+li{margin:.45rem 0}time{color:#496474}footer{border-top:1px solid #c4d2da;margin-top:2rem;padding-top:1rem}
+</style>
+</head>
+<body><main>
+<h1>모먼트 액자 개인정보처리방침</h1>
+<p>이 방침은 Android 앱 모먼트 액자(<code>kr.co.momentframe.frame</code>)에 적용됩니다. 앱은 모먼트 액자 계정 가입을 요구하지 않습니다.</p>
+<time datetime="2026-12-11">2026년 12월 11일</time>
+
+<h2>1. 앱이 처리하는 정보</h2>
+<ul>
+<li><strong>사진, 동영상, 음악 및 폴더.</strong> 권한으로 허용한 사진·동영상·음악의 이름, 경로, 파일 유형 및 날짜를 폴더 검색과 재생에 사용합니다. 선택한 파일을 읽고 앱 안에서 표시합니다. 쓰기 접근을 제공한 저장소에서는 사용자가 실행한 수신 저장과 파일 관리 작업을 처리합니다.</li>
+<li><strong>가족 기기 연결.</strong> 초대 QR과 승인으로 연결된 기기의 이름, 로컬 연결 정보, 등록 및 인증 정보를 사용합니다. 같은 네트워크에서 보낸 파일과 그 이름, 유형·크기·날짜 등은 승인한 액자에 직접 전달됩니다. 기기 등록과 전송 통신은 암호화됩니다.</li>
+<li><strong>NAS와 공유.</strong> 사용자가 설정한 NAS 주소·폴더·접근 정보는 해당 NAS를 연결하고 읽거나 쓰는 데 사용합니다. 인증이 필요한 공유의 자격증명은 액자 기기에 암호화해 보관합니다. Android 공유 메뉴에서는 사용자가 선택한 파일에 한해 선택한 앱으로 읽기 접근을 전달합니다. NAS와 공유 대상 앱은 사용자가 선택합니다.</li>
+<li><strong>선택 기능인 날씨.</strong> 도시 검색어 또는 소수 둘째 자리로 줄인 위도·경도와 표시 언어를 HTTPS 날씨 중계 서버에 보냅니다. 위치 권한 없이 도시를 직접 선택할 수 있습니다. 서버는 날씨 조회를 위해 해당 검색어 또는 좌표·언어를 WeatherAPI.com에 전달합니다. Cloudflare는 중계 요청의 통신 및 남용 방지에 필요한 접속 정보(IP 주소 포함)를 처리할 수 있습니다.</li>
+<li><strong>Google Play 구매.</strong> 프리미엄 기능을 구매하면 Google Play에서 결제를 처리합니다. 앱은 구매 요청에 설치 식별자 기반의 값을 전달하며, 상품, 구매 상태와 토큰을 확인해 권한 부여와 구매 처리를 수행합니다. 모먼트 액자는 결제 카드 번호를 받지 않습니다.</li>
+</ul>
+
+<h2>2. 외부 서비스 및 국외 처리</h2>
+<p>날씨는 Cloudflare의 Worker와 영국 소재 Zoomash Ltd의 WeatherAPI.com을 사용합니다. 요청 처리 과정에서 해당 제공자의 해외 인프라가 사용될 수 있습니다. Cloudflare는 요청 전달과 남용 방지에, WeatherAPI.com은 검색과 예보에 필요한 정보를 처리합니다. 날씨 요청에는 사진, 동영상, 음악, NAS 자격증명 또는 구매 토큰을 넣지 않습니다.</p>
+<p><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a> · <a href="https://www.weatherapi.com/privacy">WeatherAPI.com 개인정보처리방침</a> · <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></p>
+<p>이 정책 페이지는 GitHub Pages에서 제공되며, 페이지 요청에는 웹 호스팅 서비스의 정책이 적용됩니다. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a></p>
+
+<h2>3. 보관 및 삭제</h2>
+<ul>
+<li>앱 설정, 승인 폴더 참조, 즐겨찾기, 기기 연결 정보와 앱의 구매 상태는 기기에 저장됩니다. 앱 설정에서 연결을 해제하거나 Android 설정에서 권한을 철회할 수 있습니다. 앱 데이터 삭제 또는 앱 제거로 앱의 로컬 기록을 지울 수 있습니다.</li>
+<li>사용자가 공동 저장소나 NAS에 보관한 원본 및 수신 파일은 해당 저장소에서 직접 관리합니다. Google Play의 거래 기록은 Google Play에서 관리합니다.</li>
+<li>날씨 중계는 검색 결과를 최대 15분, 예보를 최대 30분 캐시합니다. 날씨 표시는 앱 설정에서 끌 수 있습니다. 제공자가 자체 서비스 운영에 필요한 정보를 처리하는 조건은 위 정책에서 확인할 수 있습니다.</li>
+<li>지원 이메일의 주소와 내용은 문의 및 권리 요청 처리를 위해 사용하고, 처리 후 삭제합니다. 법령상 보존 의무가 있는 자료는 해당 기간까지 보관합니다.</li>
+</ul>
+
+<footer>
+<p>운영 및 개인정보 문의는 <a href="mailto:rukingmst@gmail.com">모먼트 액자 운영</a>으로 보내 주세요. 보유 정보에 대해 열람, 정정, 삭제 또는 처리정지를 요청할 수 있습니다.</p>
+</footer>
+</main></body>
+</html>
